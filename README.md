@@ -18,3 +18,6 @@ An AI-powered analytics dashboard built using **Streamlit** that analyzes Google
 - TextBlob (Sentiment Analysis)
 - Streamlit
 
+## 🚀 Live Demo
+Explore the live Streamlit dashboard here:  
+🔗 https://playstore-ai-dashboard-mrg6yb9aesyttfdh6e3np9.streamlit.app/
